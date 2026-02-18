@@ -71,7 +71,7 @@ public class MainActivity extends AppCompatActivity {
      */
     private void createCostumeList() {
         costumeList = new ArrayList<>();
-        costumeList.add(new Costume("בחר תחפושת מהרשימה...", "", 0, R.drawable.lion, new ArrayList<>()));
+        costumeList.add(new Costume("בחר תחפושת מהרשימה", "", 0, R.drawable.lion, new ArrayList<>()));
         ArrayList<String> acc1 = new ArrayList<>();
         acc1.add("גלימה אדומה");
         acc1.add("חליפה כחולה");
